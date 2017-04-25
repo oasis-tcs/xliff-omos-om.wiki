@@ -11,7 +11,8 @@
                     "type": "segment|ignorable",`
 7. `sub-unit @segment="yes"` - `segment` -  `{
                     "type": "segment",`
-
+8. `sub-unit @segment="no"` - `ignorable` -  `{
+                    "type": "ignorable",`
  
 
 
