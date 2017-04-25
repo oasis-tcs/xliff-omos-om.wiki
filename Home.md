@@ -13,6 +13,9 @@
                     "type": "segment",`
 8. `sub-unit @segment="no"` - `ignorable` -  `{
                     "type": "ignorable",`
+9. `source` - `source` - `source`
+10. `target` - `target` - `target`
+11. `[character data]` - 
  
 
 
