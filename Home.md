@@ -15,7 +15,7 @@
                     "type": "ignorable",`
 9. `source` - `source` - `source`
 10. `target` - `target` - `target`
-11. [character data] - [PCDATA] - `text` : [text]` 
+11. [character data] - [PCDATA] - `text : [text]` 
  
 
 
