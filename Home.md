@@ -7,6 +7,9 @@
 3. `group` - `group` - `units++`
 4. `notes` - `notes` - `notes++`
 5. `unit` - `unit` - `subunits`
+6. `sub-unit` - segment|ignorable - 
+7. `sub-unit @segment="yes"` - `segment` -  `{
+                    "type": "segment",`
 
  
 
