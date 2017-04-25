@@ -1,1 +1,1 @@
- * means this object has not been yet defined or has been defined differently in the current JLIFF schema draft <https://github.com/oasis-tcs/xliff-omos-jliff/tree/master/JLIFF-schema-draft>
+`*` means this object has not been yet defined or has been defined differently in the current JLIFF schema draft <https://github.com/oasis-tcs/xliff-omos-jliff/tree/master/JLIFF-schema-draft>
