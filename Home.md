@@ -2,11 +2,11 @@
 
 ## LIOM - XLIFF - JLIFF mapping
 
-1. `LIFF` - `xliff` - `files++`
-2. `file` - `file` - `groups++`
-3. `group` - `group` - `units++`
+1. [secondary root object] `LIFF` - `xliff` - `files++`
+2. [secondary root object] `file` - `file` - `groups++`
+3. [optionally recursive logical root object] `group` - `group` - `units++`
 4. `notes` - `notes` - `notes++`
-5. `unit` - `unit` - `subunits`
+5. [smallest independent fragment root object] `unit` - `unit` - `subunits`
 6. `sub-unit` - `segment|ignorable` - `{
                     "type": "segment|ignorable",`
 7. `sub-unit @segment="yes"` - `segment` -  `{
