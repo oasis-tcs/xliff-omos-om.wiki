@@ -17,7 +17,7 @@
 | [character data] | [PCDATA] | `text : [text]` |
  
 
-## Conidereations on whitespace handling:
-is normalization of whitespace really an XMLism?
+## Considerations on whitespace handling:
+Is normalization of whitespace really an XMLism? What about HTML?
 JSON always preserves. This needs to be considered on switching the pipe from XLIFF to JLIFF..
 But what's the best way to handle default|preserve in LIOM?
