@@ -10,9 +10,9 @@ group of items | groups OR units
 | [optionally recursive logical root object] `group` | `group` | `units`|
 | `notes` | `notes` | `notes` |
 | [smallest independent fragment root object] `unit` | `unit` | `subunits` |
-| `sub-unit` | `segment\|ignorable` | `{ "type": "segment",...` \| `{...` |
-| `sub-unit @segment="yes"` | `segment` |  `{ "type": "segment",...` |
-| `sub-unit @segment="no"` | `ignorable` |  |
+| `sub-unit` | `segment\|ignorable` | `{ "type": "segment",` \| `{ "type": "ignorable",` |
+| `sub-unit @segment="yes"` | `segment` |  `{ "type": "segment",` |
+| `sub-unit @segment="no"` | `ignorable` | `{ "type": "ignorable",` |
 | `source` | `source` | `source` |
 | `target` | `target` | `target` |
 | [character data] | [PCDATA] | `text : "text"` |
