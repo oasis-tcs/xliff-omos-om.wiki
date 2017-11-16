@@ -11,8 +11,8 @@ group of items | groups OR units | `subfiles` array of `subfile` types |
 | `notes` | `notes` | `notes` |
 | [smallest independent fragment root object] `unit` | `unit` | `subfile` type object `{ "type": "unit",...}` |
 | `sub-unit` | `segment\|ignorable` | `subunit` type object `{ "type": "segment",...}` \| `{ "type": "ignorable",...}` |
-| `sub-unit @segment="yes"` | `segment` |  `{ "type": "segment",` |
-| `sub-unit @segment="no"` | `ignorable` | `{ "type": "ignorable",` |
+| `sub-unit @segment="yes"` | `segment` |  `{ "type": "segment",...}` |
+| `sub-unit @segment="no"` | `ignorable` | `{ "type": "ignorable",...}` |
 | `source` | `source` | `source` |
 | `target` | `target` | `target` |
 | [character data] | [PCDATA] | `text : "text"` |
